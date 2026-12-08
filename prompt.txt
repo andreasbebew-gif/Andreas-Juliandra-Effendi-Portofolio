@@ -1,0 +1,5 @@
+Keep all existing Writeups (click-to-PDF), Achievements, Certifications, Projects, Experience, About Me, Technologies, and visual styling intact. Add a distinct Hero / Identity header block for `kyr0` that feels dark, sharp, and technical while clearly differing from large character/ASCII illustration heroes:
+
+- **Distinct Visual Approach**: Instead of ASCII art illustrations, use a clean, structured dark-mode identity header featuring `kyr0` and `Andreas Juliandra Effendi` in crisp monospace typography, paired with subtle technical metadata tags/brackets (e.g., focus areas or status line) and a clean left/top accent rule (`1px` or `2px` border) for an understated engineering aesthetic.
+- **Mobile & Layout Discipline**: Keep proportions balanced across desktop and mobile with zero horizontal overflow, no forced zoom-out, and no heavy or distracting animations.
+- Keep the no-external-image rule intact and avoid generic AI startup or cliché hacker tropes.
